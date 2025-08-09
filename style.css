@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  outline: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: center;     /* centraliza verticalmente */
+  background: linear-gradient(135deg, #024b192c, #96b557, #01410530);
+  padding: 10px; /* espaço nas bordas no celular */
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 30px 20px;
+  border-radius: 30px;
+  background-color: rgba(29, 132, 41, 0.826);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+    }
+form input, form label, form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 20px;
+
+
+}
+
+form {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+form input {
+  font-size: 20px;
+  height: 40px;
+  padding: 0 20px; /* corrigido: faltava unidade no padding */
+}
+
+form input:focus {
+  outline: 1px solid rgba(6, 7, 6, 0.7);
+  outline-offset: 1px;
+}
+
+.peso, .altura {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center; /* centraliza no celular */
+}
+
+.imagem img {
+  display: block; /* melhor que flex aqui */
+  margin: 0 auto; /* centraliza horizontalmente */
+  width: 120%;    /* ocupa 100% da largura do container */
+  max-width: 800px; /* limite máximo de largura */
+  height: auto;
+  border-radius: 40px;
+  margin-left: 0; /* removido para centralizar melhor */
+}
+
+.button {
+  font-size: 30px;
+}
+
+button {
+  font-size: 20px;
+  border-radius: 5px;
+  color: rgb(3, 15, 6);
+  background-color: rgb(5, 176, 47);
+  cursor: pointer;
+  padding: 10px 20px; /* melhor clique */
+}
+
+#resultadoIMC {
+  padding: 10px;
+  border: 2px solid #2ac219;
+  background-color: #e8f5e9;
+  border-radius: 2px;
+  box-shadow: 0 0 5px rgba(141, 11, 11, 0.1);
+  margin-top: 20px; /* espaço normal */
+}
+
+/* Media queries para telas pequenas (celulares) */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .peso, .altura {
+    font-size: 20px;
+  }
+
+  form input {
+    font-size: 16px;
+    height: 35px;
+    padding: 0 15px;
+  }
+
+  .button {
+    font-size: 30px;
+  }
+
+  button {
+    font-size: 20px;
+    padding: 8px 15px;
+  }
+
+  .imagem img {
+    max-width: 100%;
+    border-radius: 20px;
+  }
+
+  .container {
+    padding: 20px 15px;
+    margin: 10px;
+  }
+}
